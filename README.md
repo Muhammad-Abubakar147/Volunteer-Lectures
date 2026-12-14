@@ -21,6 +21,9 @@ This repository serves as a collection of my teaching activities, workshops, and
 - 📚 Learning Resources
 - 🌱 Educational Contributions
 
+## 1. Webinar on Git & Github.
+- **Webinar:** [40 minutes recording_video]()
+
 ## 📚 Teaching Topics
 
 | Category | Topics |
