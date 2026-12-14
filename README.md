@@ -20,3 +20,15 @@ This repository serves as a collection of my teaching activities, workshops, and
 - 🔧 Practical Demonstrations
 - 📚 Learning Resources
 - 🌱 Educational Contributions
+
+## 📚 Teaching Topics
+
+| Category | Topics |
+|---|---|
+| Git & GitHub | Version Control, Git Commands, GitHub Workflow |
+| Python | Programming Fundamentals |
+| Web Development | HTML, CSS, JavaScript |
+| Computer Science | Technical Concepts |
+| Technology | Developer Tools & Productivity |
+
+*More topics will be added as I conduct new teaching sessions.*
