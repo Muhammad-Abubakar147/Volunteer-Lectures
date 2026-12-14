@@ -22,7 +22,7 @@ This repository serves as a collection of my teaching activities, workshops, and
 - 🌱 Educational Contributions
 
 ## 1. Webinar on Git & Github.
-- **Webinar:** [40 minutes recording_video]()
+- **Webinar:** [40 minutes recording_video](https://github.com/Muhammad-Abubakar147/Volunteer-Lectures/tree/main/Webinars)
 
 ## 📚 Teaching Topics
 
